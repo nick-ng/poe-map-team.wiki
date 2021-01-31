@@ -1,0 +1,59 @@
+## Act 1
+- All Witches put 1 wisdom scroll in guild stash.
+- All run to first Coast WP separately.
+    - First person to arrive says and everyone warps.
+- Mud Flats separately.
+- Tidal Island separately.
+    - Log out. Non-Witch buys Onslaught for Witches.
+- Submerged Passage separately.
+    - A1 puts TP before bridge and does flooded depths at Ledge WP (or rerun submerged passage).
+    - First person to reach ledge says and everyone warps.
+- B1 runs to Lower Prison, rest farm ledge.
+- A1 reaches dweller and puts TP. B1 puts TP to save progress (or Climb WP). Everyone warp to A1.
+    - Drop Onslaught gems for Witches. Drop Portal scrolls for runners.
+    - B1 leaves through A1's TP and resumes Lower Prison run.
+- B1 reaches Lower Prison. A1 warps to B1.
+    - A1 finds Trial, B1 finds Brutus (or vice versa).
+    - All do Brutus. Drop Portal scrolls for runners. Take runner's TP.
+    - All do Trial. A1 runner already got Trial so start running to Ship Graveyard.
+- Rest farm Prisoner's Gate.
+- A1 reaches Ship Graveyard and B1 warps.
+    - A1 runs to Merveil, B1 does All-Flame. No one else needs All-Flame.
+    - B1 gets to Fairgraves and puts TP. A1 puts TP to save progress. All warp to B1.
+- A1 continues running to Merveil. Rest farm Prisoner's Gate.
+- A1 reaches Merveil and puts TP. All finish Act 1.
+
+## Act 2
+- Southern Forest separately
+- A2 runs to Crossroads WP, B2 Runs to Western forest WP, C2 runs to Den
+    - When C2 finds the beast, A2 should be at Crossroads WP and B2 at Riverways WP. C2 puts TP and all do White Beast.
+- A2 returns to Crossroads WP and C2 warps to A2. A2 runs to Chamber of Sins, C2 runs to Bridge, B2 finds Weaver.
+    - You only need to click the table. All get the Gem.
+- C2 probably at Kraityn. All kill Kraitlyn.
+    - A2 finds Trial (Chamber of Sins 1 WP may be faster).
+    - B2 continues to Weaver.
+    - C2 go to Fellshrine Ruins for Trial.
+- B2 reaches Weaver. All warp to Weaver.
+    - If A2 found Trial, all get A2's trial. A2 runs to Oak.
+    - B2 runs to Skill Point.
+    - C2 continues finding trial.
+- A2 reaches Oak. All kill Oak.
+    - All do B2's skill point item.
+    - A2 returns to Oak tp and finds Roots. Rest turn in skill point item.
+- A2 runs to roots WP, puts TP and runs to ball.
+    - Rest finish roots quest.
+    - B2 runs to Alira.
+- B2 puts TP at Alira. Farm somewhere.
+- A2 puts TP at ball.
+    - All kill Alira.
+    - All TP to ball (A2 last) then walk to separate Northern Forest.
+- All run to Cavern.
+    - Highest level warp to Cavern and run to WP.
+    - Rest farm Northern Forest.
+- Warp to Cavern runner when at WP (?)
+    - Continue farming Northern Forest.
+- Start Vaal Oversoul fight.
+    - A2 turns in skill point.
+    - Everyone crafts level 20 wands.
+    - One person stays in Pyramid to tag boss.
+- All finish Act 2.
