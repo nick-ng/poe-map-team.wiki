@@ -26,11 +26,11 @@
   - **Mark** tags Fairgraves and puts TP.
   - **Nick** tags Merveil phase 2 and everyone warps.
 - Take Southern Forest WP to Act 1 town -> Fairgraves TP.
-- **David** opens TP.
+- **David** opens TP. Buy Smoke Mine for Templars and Scions.
 
 ## Act 2
 
-- Sort out gems etc. Buy Smoke Mine for Templars and Scions. First 2 people ready call out and run to act 2 town.
+- Southern Forest separately
   - All warp to first person in act 2 town.
   - All farm Riverways separately.
 - **Nick** Old Fields, put TP near The Den and continues running to Crossroads WP
