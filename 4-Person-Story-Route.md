@@ -45,20 +45,19 @@
   - All take **Jac**'s TP for beast.
   - All take **David**'s TP for Trial.
 - **Nick** Crossroads -> Broken Bridge -> TP at Karitlyn
-- **Mark** Western Forest -> TP at Alira -> farm
-- **Jac** Riverways -> Wetlands -> TP at Oak -> WP
-- **David** Crypt 1 -> Trial -> TP
+- **Mark** Western Forest -> TP at Alira -> farm.
+- **Jac** Western Forest -> tag skill point and TP.
+- **David** Riverways -> Wetlands -> TP at Oak -> WP.
   - All take **Jac**'s TP for Roots quest -> WP to town.
   - All take **Nick**'s TP for Kraitlyn.
   - All take **Mark**'s TP for Alira.
   - All take **Jac**'s TP for Oak.
-  - All take **David**'s TP for Trial.
   - Turn in Apex.
-- **Mark** Western Forest -> tag skill point and TP.
 - **Nick** run to ball and TP.
-  - All take **Mark**'s TP for skill point.
   - All take **Nick**'s TP for ball.
-- **Nick** Caverns -> Pyramid ->
+- **Nick** Caverns -> Pyramid -> TP
+- **David** Crypt 1 -> Trial -> TP -> warp to someone in Northern Forest
 - Rest farm Northern Forest.
   - All kill Vaal Oversoul -> TP
+  - **David**'s TP for Trial
   - Turn in skill point.
