@@ -30,11 +30,6 @@
 
 ## Act 2
 
-**Nick** = Nick
-**Mark** = Mark
-**Jac** = Jac
-**David** = David
-
 - Sort out gems etc. Buy Smoke Mine for Templars and Scions. First 2 people ready call out and run to act 2 town.
   - All warp to first person in act 2 town.
   - All farm Riverways separately.
