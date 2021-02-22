@@ -52,6 +52,7 @@
   - All take **Nick**'s TP for Kraitlyn.
   - All take **Mark**'s TP for Alira.
   - All take **Jac**'s TP for Oak.
+  - All take **David**'s TP for skill point.
   - Turn in Apex.
 - **Nick** run to ball and TP.
   - All take **Nick**'s TP for ball.
