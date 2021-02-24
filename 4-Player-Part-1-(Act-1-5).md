@@ -48,12 +48,14 @@
 - **Mark** Western Forest -> TP at Alira -> farm.
 - **Jac** Western Forest -> tag skill point and TP.
 - **David** Riverways -> Wetlands -> TP at Oak -> WP.
-  - All take **Jac**'s TP for Roots quest -> WP to town.
+  - All take **Jac**'s TP for skill point.
   - All take **Nick**'s TP for Kraitlyn.
   - All take **Mark**'s TP for Alira.
-  - All take **Jac**'s TP for Oak.
-  - All take **David**'s TP for skill point.
-  - Turn in Apex.
+  - All take **David**'s TP for Oak.
+  - All turn in Apex.
+  - David go to Wetlands WP.
+  - All warp to **David** for Roots quest.
+  - David turn in Apex.
 - **Nick** run to ball and TP.
   - All take **Nick**'s TP for ball.
 - **Nick** Caverns -> Pyramid -> TP
