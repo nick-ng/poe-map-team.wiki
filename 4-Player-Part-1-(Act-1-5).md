@@ -1,3 +1,6 @@
+# Out of date.
+Refer to the route in source control https://github.com/nick-ng/poe-map-team/blob/main/story-route/4-player-part-1.md
+
 ## Act 1
 
 - All Witches put 1 wisdom scroll in guild stash.
