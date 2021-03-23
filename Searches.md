@@ -33,3 +33,9 @@
 
 - Gain Chaos Damage Weapon - https://www.pathofexile.com/trade/search/Ritual/lR9dEMkcV
 - Sentari's Answer - https://www.pathofexile.com/trade/search/Ritual/yk3pqcR
+
+## Solo Mappers
+- Tremor Rod - https://www.pathofexile.com/trade/search/Ritual/rR7REguQ
+- Soul Mantle - https://www.pathofexile.com/trade/search/Ritual/pP42DXf0
+- Kikazaru - https://www.pathofexile.com/trade/search/Ritual/d2yZiJ
+- Self-Flagellation - https://www.pathofexile.com/trade/search/Ritual/85wbuV
