@@ -35,7 +35,7 @@
 - Sentari's Answer - https://www.pathofexile.com/trade/search/Ritual/yk3pqcR
 
 ## Solo Mappers
-- Tremor Rod - https://www.pathofexile.com/trade/search/Ritual/rR7REguQ
-- Soul Mantle - https://www.pathofexile.com/trade/search/Ritual/pP42DXf0
-- Kikazaru - https://www.pathofexile.com/trade/search/Ritual/d2yZiJ
+- Tremor Rod (41) - https://www.pathofexile.com/trade/search/Ritual/rR7REguQ
+- Soul Mantle (49) - https://www.pathofexile.com/trade/search/Ritual/pP42DXf0
+- Kikazaru (20) - https://www.pathofexile.com/trade/search/Ritual/d2yZiJ
 - Self-Flagellation - https://www.pathofexile.com/trade/search/Ritual/85wbuV
