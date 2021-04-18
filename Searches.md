@@ -34,6 +34,10 @@
 - Gain Chaos Damage Weapon - https://www.pathofexile.com/trade/search/Ritual/lR9dEMkcV
 - Sentari's Answer - https://www.pathofexile.com/trade/search/Ritual/yk3pqcR
 
+## Energy Shield Support
+
+- 222 Skin of the Loyal - https://www.pathofexile.com/trade/search/Ultimatum/W6BYWZSm
+
 ## Solo Mappers
 - Tremor Rod (41) - https://www.pathofexile.com/trade/search/Ritual/rR7REguQ
 - Soul Mantle (49) - https://www.pathofexile.com/trade/search/Ritual/pP42DXf0
