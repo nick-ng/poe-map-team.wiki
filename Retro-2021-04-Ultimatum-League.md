@@ -2,15 +2,15 @@
 
 ## David's Notes
 
-- <text>
+- \<text>
 
 ## Jay's Notes
 
-- <text>
+- \<text>
 
 ## Mark's Notes
 
-- <text>
+- \<text>
 
 ## Nick's Notes
 
