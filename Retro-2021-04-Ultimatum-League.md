@@ -7,5 +7,7 @@
 
 ## For Next League Start
 
-- Switch Stalwart Commander stacker to Mana Guardian. Might be easier to build?
+- Switch Stalwart Commander stacker to Mana Guardian.
+  - Stalwart Commander stacker is a bit lack-luster without Divergent Determination and awkward to respec.
+  - Mana Guardian can level as Archmage Cremation and switch with basically the same tree.
 - Doedre's Skin for Curse support
